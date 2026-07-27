@@ -1,0 +1,14 @@
+{
+  "name": "infigure",
+  "version": "1.0.0",
+  "description": "Connects ChatGPT Codex and Claude to Infigure workspace tools.",
+  "mcpServers": {
+    "infigure": {
+      "command": "npx",
+      "args": ["-y", "@infigure/mcp-bridge"],
+      "env": {
+        "INFIGURE_BASE_URL": "https://www.infigure.studio"
+      }
+    }
+  }
+}
